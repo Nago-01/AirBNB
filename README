@@ -1,0 +1,85 @@
+# AirBNB ITALIAN PRICE PREDICTION
+
+This project analyzes and predicts Airbnb property prices in Italy using data science and machine learning techniques. The workflow includes data cleaning, exploratory data analysis, feature selection, and predictive modeling with XGBoost.
+
+## Project Structure
+
+AirBNB.ipynb: Main Jupyter notebook containing all code, analysis, and visualizations.
+README: Project overview and instructions.
+
+## Data
+
+The dataset contains listings from Italian Airbnb properties with features such as:
+
+- Listings id
+- Last year reviews
+- Host since
+- Host is superhost
+- Host number of listings
+- Neighbourhood
+- Beds number
+- Bedrooms number
+- Property type
+- Maximum allowed guests
+- Price
+- Total reviews
+- Rating score
+- Accuracy score
+- Cleanliness score
+- Checkin score
+- Communication score
+- Location score
+- Value for money score
+- Reviews per month
+- City
+- Season
+- Bathrooms number
+- Bathrooms type
+- Coordinates
+- Date of scraping
+
+## Workflow
+
+1. Data Import & Cleaning
+   - Data loaded from CSV using a custom wrangle function.
+   - Date columns converted to datetime.
+   - Numeric columns coerced to appropriate types.
+   - Missing values handled.
+2. Exploratory Data Analysis (EDA)
+   - Descriptive statistics and feature distributions.
+   - Correlation heatmaps using seaborn.
+   - Mutual information scores for feature selection.
+3. Feature Engineering
+   - Label encoding for categorical features.
+   - Selection of relevant features for modeling.
+4. Model Training
+   - Train-test split using scikit-learn.
+   - Outlier clipping using quantiles.
+   - Model: XGBRegressor from XGBoost.
+   - Early stopping and hyperparameter tuning.
+5. Evaluation
+   - Metrics: Mean Absolute Error (MAE), Mean Squared Error (MSE), R2 Score.
+   - Comparison of training and test performance.
+6. Prediction
+   - Predict prices for sample properties.
+   - Output rounded predictions.
+
+## REQUIREMENTS
+
+- Python 3.12+
+- pandas, numpy, seaborn, matplotlib
+- scikit-learn
+- xgboost
+- Jupyter Notebook
+
+## USAGE
+
+- Open AirBNB.ipynb in Jupyter.
+- Run all cells sequentially.
+- Review outputs, visualizations, and predictions.
+
+## RESULTS
+
+The notebook demonstrates the full pipeline from raw data to price prediction.
+Model performance metrics are printed for evaluation.
+Sample predictions for the first five properties are shown.
